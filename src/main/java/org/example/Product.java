@@ -55,3 +55,7 @@ public class Product {
         return "id|name|price";
     }
 }
+//public void checkOut(String name) {
+//    isCheckedOut = true;
+//    checkedOutTo = name;
+//}
